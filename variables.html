@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables in JavaScript</title>
+</head>
+<body>
+    <script>
+        const a = 10;
+        //a = 20;
+        console.log(a);
+        //scope - function var
+        function varvar1() {
+            var name = "Gamana";
+            console.log(name);
+        }
+        varvar1()
+        if(true) {
+            let z = 100;
+            const pi = 3.14;
+            console.log(z);
+            console.log(pi);
+        }
+
+        //Variables are case sensitive
+        //A-Z a-z 0-9
+        //Special characters ($) or (_)
+        //Cannot start with digit
+        //Cannot have keywords
+        //standard snakecase,camelcase
+        let stu_Age = 30;
+        console.log(stu_Age);
+
+        let Age1 = 31;
+        Age1 = Age1 + 1;
+        console.log(Age1);
+    </script>
+</body>
+</html>

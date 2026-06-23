@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Validation</title>
+</head>
+<body>
+    <form>
+        <label for="username">Enter Username:</label>
+        <input type="text" id="username" name="username">
+        <br><br>
+        <label for="email">Enter Email ID:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+        <label for="password">Enter Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+        <button type="submit">Submit</button>
+        <script>
+            let i = document.getElementById("username");
+            let f = document.querySelector("form");
+           i.addEventListener("keypress", (p) => {
+            const pattern = /^[A-Za-z]$/
+            if (!pattern.test(event.key)) {
+                event.preventDefault();
+            }
+        });
+        f.addEventListener("submit", (event) => {
+            event.preventDefault();
+        let un = document.getElementById("username").value.trim();
+        let regexun = /^[A-Za-z]+$/;
+        if (un === "") {
+            alert("Username Cannot be Empty");
+        }
+        else if (un.length < 2) {
+            alert("Warning: Username should be more than 2 characters");
+        } else if(un.length > 15) {
+            alert("Warning: Username should be less than 15 characters");
+        } else if(!regexun.test()) {
+            alert("Only alphabets are allowed");
+        } else {
+            alert("Valid name");
+        }
+        const email = document.getElementById("email").value.trim();
+        const emailpattern = /^[A-Za-z0-9._-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,}$/;
+        if(!emailpattern.test(email)) {
+            alert("Please enter valid email");
+        } else {
+            alert("Valid email");
+        }
+        const password = document.getElementById("password").value.trim();
+        const passwordpattern = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+        if(!passwordpattern.test(password)) {
+            alert("Password must be 8 characters long and include atleast one letter and one number.");
+        } else {
+            alert("Valid password");
+        }
+        alert("Form Submitted");
+    });
+        </script>
+    </form>
+</body>
+</html>

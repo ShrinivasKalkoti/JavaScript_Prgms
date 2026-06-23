@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pop Ups</title>
+</head>
+<body>
+    <h4>Popups in JS</h4>
+    <hr>
+    <script>
+        alert("form submitted successfully");
+        alert("Warning only 500MB left");
+        let choice = confirm("Do you want to continue");
+        document.writeln("The user selected: ", choice);
+        document.write("<br>");
+        document.writeln("The user selected: ", (choice ? "ok" : "cancel"));
+        //prompt 
+        let name = prompt("Enter your name");
+        alert("The user entered " + name);
+        //prompt to add two numbers
+        let n1 = prompt("Enter first number");
+        let n2 = prompt("Enter second number");
+        let sum = n1 + n2;
+        document.writeln(sum);
+    </script>
+</body>
+</html>
